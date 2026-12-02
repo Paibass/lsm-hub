@@ -1,9 +1,14 @@
 # LSM Hub
-Aplicación estática mobile-first. Carga manual del XLSX, sin servidor ni servicios externos. Los datos y mediciones se guardan en el navegador. No subir archivos corporativos al repositorio.
+Aplicación web desarrollada para facilitar el trabajo diario de los coordinadores de Marketing LSM de KFC, diseñada principalmente para su uso desde el celular
 
-## GitHub Pages
-Subir `index.html`, `.nojekyll`, `.gitignore` y `README.md` a la raíz del repositorio. En Settings > Pages elegir Deploy from a branch > main > /(root) > Save. El sitio normalmente es público; publicar solo código autorizado, nunca el Excel.
+## Funcionalidades
+Horarios: consulta de horarios personales y agenda de trabajo.
 
-## Cronómetros
-Cada cliente tiene un cronómetro independiente. El primer toque en Inicio lo arranca y el segundo guarda una única vuelta sin detenerlo. Finalizar congela el tiempo total. Se puede finalizar sin registrar una vuelta. Nueva toma pide confirmación dentro de la app. CSV exporta vueltas y totales de filas completas. Los cronómetros de la versión anterior no se migran porque su lógica era diferente.
-"# lsm-hub" 
+Toma de tiempos: seguimiento simultáneo de hasta 10 clientes, con registro de tiempos parciales y totales. Permite exportar los resultados en CSV.
+
+Calendario LSM: consulta de campañas, aperturas y eventos.
+
+Perfil: visualización de los referentes y locales asignados a cada coordinador.
+
+## Funcionamiento
+La aplicación obtiene los datos mediante la carga manual del Excel de coordinadores LSM. La información se procesa y almacena localmente en el navegador, sin modificar el archivo original.
