@@ -1,0 +1,145 @@
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 8px;
+    margin: 14px 0;
+}
+
+.stat {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    padding: 12px 5px;
+    text-align: center;
+}
+
+.stat b {
+    display: block;
+    font-size: 24px;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -.6px;
+}
+
+.stat span {
+    font-size: 10px;
+    color: var(--muted);
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.thead,.timerrow {
+    display: grid;
+    grid-template-columns: 25px minmax(0,1fr) minmax(0,1fr) 57px;
+    gap: 7px;
+    align-items: center;
+}
+
+.thead {
+    text-align: center;
+    font-size: 11px;
+    color: var(--muted);
+    padding: 0 0 8px;
+}
+
+.timerrow {
+    padding: 7px 0;
+    border-top: 1px solid var(--line);
+}
+
+.timerrow button {
+    min-height: 46px;
+    border-radius: 9px;
+    font-weight: 800;
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+    padding: 0 3px;
+}
+
+.start {
+    background: var(--red);
+    color: white;
+}
+
+.finish {
+    background: #222;
+    color: white;
+}
+
+.timerrow button:disabled {
+    background: #f2f1ef;
+    color: #a09e9b;
+}
+
+.timerrow button.stamp {
+    background: #f2f1ef;
+    color: #343437;
+}
+
+.duration {
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.running {
+    color: var(--red);
+}
+
+.done {
+    color: #15804a;
+}
+
+.timerrow button.live {
+    outline: 2px solid #f5a623;
+    outline-offset: -2px;
+}
+
+.timerrow button.stamp:disabled {
+    color: #15804a;
+    opacity: 1;
+    background: #eaf5ee;
+}
+
+#resetPanel {
+    padding: 12px;
+    border: 1px solid #f2c5ce;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    background: #fff6f7;
+}
+
+#resetPanel p {
+    font-size: 13px;
+}
+
+#resetPanel .controls {
+    margin: 9px 0 0;
+}
+
+/* Espacio para el reinicio individual, sin desplazamiento horizontal. */
+.thead, .timerrow {
+    grid-template-columns: 24px minmax(0, 1fr) minmax(0, 1fr) 49px 44px;
+    gap: 5px;
+}
+.timerrow button.reset-one {
+    background: #f3f2ef;
+    color: #76767d;
+    font-size: 22px;
+}
+.timerrow button.reset-one:active {
+    background: #fee2e2;
+    color: var(--red);
+}
+.timerrow button.reset-one:disabled {
+    opacity: .35;
+}
+@media (max-width: 360px) {
+    .timerrow button { font-size: 12px; }
+    .thead, .timerrow { gap: 3px; }
+    .duration { font-size: 12px; }
+}
+
+.timer-card {
+    padding: 12px;
+}

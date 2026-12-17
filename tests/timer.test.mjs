@@ -1,0 +1,28 @@
+import assert from 'node:assert/strict';
+import { act, elapsed, freshTimers, running, complete } from '../js/services/timer.js';
+import { getScheduleClass } from '../js/core/utils.js';
+
+const { items } = freshTimers();
+const [a, b] = items;
+assert.equal(items.length, 10);
+assert.equal(act(a, 'end', 1000), false);
+act(a, 'start', 1000);
+act(b, 'start', 2000);
+act(a, 'start', 81000);
+assert.equal(a.lap, 80000);
+assert.equal(running(a), true);
+assert.equal(elapsed(a, 226000), 225000);
+assert.equal(act(a, 'start', 100000), false);
+act(a, 'end', 226000);
+assert.equal(complete(a), true);
+assert.equal(elapsed(a, 500000), 225000);
+act(a, 'reset');
+assert.deepEqual(a, { began: null, lap: null, ended: null });
+assert.equal(running(b), true);
+assert.equal(b.began, 2000);
+act(b, 'end', 3000);
+act(b, 'reset');
+assert.equal(b.ended, null);
+for (const status of ['OFF', 'Feriado', 'Vacaciones', 'Cumpleaños', 'Licencia']) assert.equal(getScheduleClass(status), 'special');
+assert.equal(getScheduleClass('9 a 16'), '');
+console.log('Pruebas de cronómetros y estados: OK');

@@ -1,14 +1,18 @@
 # LSM Hub
-Aplicación web desarrollada para facilitar el trabajo diario de los coordinadores de Marketing LSM de KFC, diseñada principalmente para su uso desde el celular
 
-## Funcionalidades
-Horarios: consulta de horarios personales y agenda de trabajo.
+Aplicación web para el trabajo diario de los coordinadores de Marketing LSM de KFC, pensada para su uso desde el celular.
 
-Toma de tiempos: seguimiento simultáneo de hasta 10 clientes, con registro de tiempos parciales y totales. Permite exportar los resultados en CSV.
+- **Horarios:** consulta de horarios personales y agenda mensual.
+- **Toma de tiempos:** 10 cronómetros independientes, con vuelta, tiempo total y reinicio individual o general.
+- **Calendario LSM:** campañas, aperturas y eventos.
+- **Perfil:** supervisores y locales asignados a cada coordinador.
 
-Calendario LSM: consulta de campañas, aperturas y eventos.
+Los datos se obtienen mediante la carga del Excel y se almacenan en el navegador. El archivo original no se modifica ni se envía a un servidor.
 
-Perfil: visualización de los referentes y locales asignados a cada coordinador.
+## Uso local
 
-## Funcionamiento
-La aplicación obtiene los datos mediante la carga manual del Excel de coordinadores LSM. La información se procesa y almacena localmente en el navegador, sin modificar el archivo original.
+Servir la carpeta con `python -m http.server 8000` y abrir `http://localhost:8000`, o usar Live Server en VS Code. No requiere instalar dependencias de JavaScript ni compilar. Los módulos ES necesitan HTTP/HTTPS, no abrir `index.html` directamente como archivo.
+
+## GitHub Pages
+
+Subir el contenido de esta carpeta a la raíz del repositorio y habilitar Pages desde `main` / `(root)`. No subir el Excel corporativo.

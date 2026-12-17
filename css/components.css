@@ -1,0 +1,191 @@
+.upload {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--red);
+    border: 1px solid #f2c5ce;
+    background: #fff6f7;
+    padding: 10px 12px;
+    border-radius: 10px;
+    white-space: nowrap;
+}
+
+.card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 17px;
+    padding: 16px;
+    margin: 14px 0;
+}
+
+.hero {
+    background: var(--red);
+    color: white;
+    border: 0;
+    padding: 21px;
+}
+
+.hero .muted {
+    color: #ffe6ea;
+}
+
+.hero strong {
+    display: block;
+    font-size: 35px;
+    letter-spacing: -1px;
+    margin: 8px 0;
+}
+
+.hero p {
+    font-size: 16px;
+    font-weight: 650;
+}
+
+.label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: .8px;
+    font-weight: 750;
+    color: var(--muted);
+}
+
+.hero .label {
+    color: #ffdce2;
+}
+
+.line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.line:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+.day {
+    min-width: 56px;
+    font-weight: 750;
+}
+
+.detail {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+.pill {
+    border-radius: 8px;
+    background: #f3f2ef;
+    padding: 6px 9px;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.today {
+    color: var(--red);
+}
+
+select {
+    width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: white;
+    padding: 12px;
+    color: var(--ink);
+    margin-top: 8px;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin: 14px 0;
+}
+
+.controls>* {
+    flex: 1;
+}
+
+.btn {
+    border-radius: 11px;
+    padding: 13px;
+    background: #eeeae7;
+    color: #333;
+    font-weight: 750;
+}
+
+.primary {
+    background: var(--red);
+    color: white;
+}
+
+.btn:disabled {
+    opacity: .45;
+}
+
+.eventdate {
+    width: 49px;
+    flex-shrink: 0;
+    text-align: center;
+    background: #fff1f3;
+    color: var(--red);
+    border-radius: 9px;
+    padding: 6px;
+    font-weight: 850;
+    font-size: 21px;
+    line-height: 1.1;
+}
+
+.eventdate small {
+    display: block;
+    font-size: 10px;
+    text-transform: uppercase;
+}
+
+.chips {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.chip {
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    padding: 11px;
+    font-weight: 650;
+    overflow-wrap: anywhere;
+}
+
+.status {
+    font-size: 12px;
+    overflow-wrap: anywhere;
+    margin: 10px 0;
+    color: var(--muted);
+}
+
+.error {
+    color: #b00020;
+}
+
+.empty {
+    text-align: center;
+    padding: 28px 12px;
+}
+
+.empty p {
+    margin: 8px 0 17px;
+}
+
+/* Todos los estados especiales comparten el mismo color. */
+.pill.special {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.event-text {
+    white-space: pre-line;
+}
